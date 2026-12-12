@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   python_min: '3.11'
-  version: "0.4.0"
+  version: "0.4.2"
 
 package:
   name: gdptools
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/gdptools/gdptools-${{ version }}.tar.gz
-  sha256: 7e1c221b6d9c0a564e336156d5e4c3fe226032b563f118864d34c4c53c5276a5
+  sha256: 736e659134073b7a9f7831afae383f509c43206e85974d7f97d2fae3824351d3
 
 build:
   number: 0
