@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.4.2"
+  version: "0.5.0"
 
 package:
   name: gdptools
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/gdptools/gdptools-${{ version }}.tar.gz
-  sha256: 736e659134073b7a9f7831afae383f509c43206e85974d7f97d2fae3824351d3
+  sha256: da89d213bc35ff5dbaacaf8a4376e100e5b37786993543fa38a81a6422a139cb
 
 build:
   number: 0
