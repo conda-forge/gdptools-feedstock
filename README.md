@@ -5,9 +5,9 @@ Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/gdptools-feedst
 
 Home: https://code.usgs.gov/wma/nhgf/toolsteam/gdptools
 
-Package license: Unlicense
+Package license: CC0-1.0
 
-Summary: Tools for GeoData Portal polygon-to-polygon intersections.
+Summary: Tools for polygon-to-polygon intersections and area-weighted statistics.
 
 Current build status
 ====================
